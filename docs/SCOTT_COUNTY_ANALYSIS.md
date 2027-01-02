@@ -1,10 +1,12 @@
 # Scott County, Iowa - Census Data Analysis Summary
 
-> **Correction, January 2027: every education figure for Scott County here is wrong.**
+> **Correction, January 2027: the education figures for Scott County here were wrong, and are now corrected in place.**
 > The scripts asked the Census for the wrong codes, so associate's degrees were counted as
 > bachelor's degrees. That made Scott County look far better educated than it is, and put it first.
 > The other counties used the right codes. Conclusions that rest on that lead don't hold either.
-> This page is kept as it was written in October 2025. For the current figures, see
+> The right figure for 2021 is 33.6%: second of the four, behind Linn (34.3%) and ahead of
+> Dubuque (32.1%) and Black Hawk (29.5%). By 2024 Scott County is first, with 36.6%.
+> The rest of this page is as it was written in October 2025. For the current figures, see
 > [`data/processed/county_comparison`](../data/processed/county_comparison).
 
 **Analysis Date:** October 6, 2025  
@@ -19,7 +21,7 @@ Scott County, Iowa shows **strong performance** across multiple metrics compared
 
 ### Key Highlights
 
-- **Education:** Scott County is **13.8 percentage points above** Iowa state average for bachelor's degrees
+- **Education:** Scott County is **3.9 percentage points above** (corrected, was 13.8) Iowa state average for bachelor's degrees
 - **Income:** Median household income **$2,246 (3.4%) higher** than state average
 - **Housing:** Home values **$11,400 (7.1%) higher** than state average
 - **Population:** Growing at **+931 people/year average** (0.56% annually)
@@ -32,9 +34,9 @@ Scott County, Iowa shows **strong performance** across multiple metrics compared
 
 | Metric                      | Scott County | Iowa State | Difference    |
 | --------------------------- | ------------ | ---------- | ------------- |
-| Bachelor's degree or higher | ~~43.5%~~    | 29.7%      | **+13.8 pts** |
+| Bachelor's degree or higher | ~~43.5%~~ 33.6%    | 29.7%      | **+3.9 pts** |
 
-**Analysis:** Scott County significantly outperforms the state average in higher education attainment, suggesting a more educated workforce and potentially higher-skilled job opportunities in the area.
+**Analysis:** Scott County is ahead of the state average in higher education attainment, suggesting a more educated workforce and potentially higher-skilled job opportunities in the area.
 
 ### Income 💰
 
@@ -81,16 +83,16 @@ Scott County, Iowa shows **strong performance** across multiple metrics compared
 
 **Period:** 2012-2021 (10 years)
 
-- **Starting Point:** 41.0% (2012)
-- **Ending Point:** ~~43.5%~~ (2021)
-- **Total Growth:** +2.5 percentage points
-- **Average Annual Change:** +0.28 pts/year
+- **Starting Point:** ~~41.0%~~ 30.8% (2012)
+- **Ending Point:** ~~43.5%~~ 33.6% (2021)
+- **Total Growth:** +2.8 percentage points (corrected, was 2.5)
+- **Average Annual Change:** +0.31 pts/year (corrected, was 0.28)
 
 **Notable Trends:**
 
-- **2015-2019:** Stagnation/slight decline (41.1% plateau)
-- **2020:** Strong rebound (+1.64 pts) - largest single-year gain
-- **2021:** Continued growth (+0.76 pts)
+- **2015-2019:** Stagnation/slight decline (~~41.1%~~ about 32% plateau)
+- **2020:** Rebound (+0.81 pts, corrected, was 1.64)
+- **2021:** Largest single-year gain (+0.98 pts, corrected, was 0.76)
 
 The stagnation period (2015-2019) may reflect economic conditions or demographic shifts, while the 2020-2021 rebound could indicate recovery or new educational initiatives.
 
@@ -186,7 +188,7 @@ The following cities can be analyzed individually:
 
 ### Strengths
 
-1. **Highly Educated Population:** 13.8 pts above state average in bachelor's degrees
+1. **Highly Educated Population:** 3.9 pts above state average (corrected, was 13.8) in bachelor's degrees
 2. **Strong Income Growth:** 33.6% increase over 13 years, accelerating recently
 3. **Stable Housing Market:** Consistent appreciation with no decline years
 4. **Above-Average Home Values:** $11,400 higher than state median

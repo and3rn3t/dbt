@@ -10,7 +10,7 @@ Get your dbt Analytics environment running in minutes with Docker!
 
 ```bash
 # 1. Clone and enter directory
-git clone https://github.com/and3rn3t/dbt.git && cd dbt
+git clone https://github.com/and3rn3t/data.git && cd data
 
 # 2. Configure environment
 cp .env.example .env

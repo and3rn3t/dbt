@@ -28,7 +28,7 @@ Use this checklist to ensure a smooth deployment.
 
 ## Project Deployment
 
-- [ ] Repository cloned: `git clone https://github.com/and3rn3t/dbt.git`
+- [ ] Repository cloned: `git clone https://github.com/and3rn3t/data.git`
 - [ ] `.env` file created from `.env.example`
 - [ ] Strong passwords set in `.env` file
 - [ ] `.env` file secured: `chmod 600 .env`

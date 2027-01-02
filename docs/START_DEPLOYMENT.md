@@ -1,7 +1,7 @@
 # 🚀 DEPLOY TO PRODUCTION NOW - STEP BY STEP
 
 **Status:** ✅ Ready to Deploy  
-**Repository:** https://github.com/and3rn3t/dbt  
+**Repository:** https://github.com/and3rn3t/data  
 **Latest Commit:** Synced and pushed
 
 ---
@@ -11,7 +11,7 @@
 SSH into your Ubuntu server and run:
 
 ```bash
-git clone https://github.com/and3rn3t/dbt.git && cd dbt
+git clone https://github.com/and3rn3t/data.git && cd data
 chmod +x deploy-production.sh
 ./deploy-production.sh
 ```
@@ -53,10 +53,10 @@ Once connected to your Ubuntu server, run:
 
 ```bash
 # Clone repository
-git clone https://github.com/and3rn3t/dbt.git
+git clone https://github.com/and3rn3t/data.git
 
 # Enter directory
-cd dbt
+cd data
 
 # Make script executable
 chmod +x deploy-production.sh
@@ -455,7 +455,7 @@ Before going live:
 **Copy these commands to your Ubuntu server:**
 
 ```bash
-git clone https://github.com/and3rn3t/dbt.git && cd dbt
+git clone https://github.com/and3rn3t/data.git && cd data
 chmod +x deploy-production.sh
 ./deploy-production.sh
 ```
