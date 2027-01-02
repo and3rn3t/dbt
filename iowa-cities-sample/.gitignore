@@ -1,0 +1,98 @@
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+.RDataTmp
+
+# User-specific files
+.Ruserdata
+
+# Example code in package build process
+*-Ex.R
+
+# Output files from R CMD build
+/*.tar.gz
+
+# Output files from R CMD check
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user/
+
+# produced vignettes
+vignettes/*.html
+vignettes/*.pdf
+
+# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.httr-oauth
+
+# knitr and R markdown default cache directories
+*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+# R Environment Variables
+.Renviron
+
+# pkgdown site
+docs/
+
+# translation temp files
+po/*~
+
+# RStudio Connect folder
+rsconnect/
+
+# Analysis logs (keep structure with .gitkeep)
+outputs/logs/*.log
+
+# Cache files
+data/cache/*.rds
+
+# Analysis state files
+outputs/.analysis_state.rds
+outputs/.data_checksums.rds
+
+# targets pipeline
+_targets/
+
+# Large output files (uncomment if needed)
+# outputs/figures/*.png
+# outputs/figures/*.jpg
+# outputs/figures/*.pdf
+# outputs/tables/*.csv
+# outputs/reports/*.html
+# outputs/reports/*.pdf
+
+# Interactive maps (can be large)
+# outputs/*.html
+
+# Data files (optional - uncomment to ignore data files)
+# data/raw/*
+# data/processed/*
+# data/external/*
+# !data/**/README.md
+
+# renv library (if using renv for package management)
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
