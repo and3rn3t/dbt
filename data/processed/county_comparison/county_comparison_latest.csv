@@ -1,5 +1,5 @@
 county,year,total_population,median_household_income,per_capita_income,poverty_rate_pct,unemployment_rate_pct,bachelor's_degree_or_higher_pct,median_home_value,median_gross_rent,median_age
-Scott County (Davenport/Bettendorf),2021,174170,67675,38044,11.83,4.11,,172100,852,38.7
-Linn County (Cedar Rapids),2021,228567,70360,38106,9.57,3.9,34.31,167000,824,37.9
-Black Hawk County (Waterloo),2021,131396,57191,32579,14.97,5.16,29.53,155400,844,35.6
-Dubuque County (Dubuque),2021,98687,68198,35816,9.31,4.06,32.1,183700,836,38.6
+Scott County (Davenport/Bettendorf),2024,174608,78277,43847,11.5,3.65,36.6,222000,1005,39.4
+Linn County (Cedar Rapids),2024,230004,77649,43820,9.41,3.45,34.74,214300,945,39
+Black Hawk County (Waterloo),2024,131049,66417,37541,14.95,4.56,30.29,188900,989,35.7
+Dubuque County (Dubuque),2024,99030,77630,41404,9.65,3.66,33.37,237300,959,39.1
