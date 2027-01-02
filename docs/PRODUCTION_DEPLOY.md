@@ -21,8 +21,8 @@ On your Ubuntu server:
 
 ```bash
 # Clone repository
-git clone https://github.com/and3rn3t/dbt.git
-cd dbt
+git clone https://github.com/and3rn3t/data.git
+cd data
 
 # Make script executable
 chmod +x deploy-production.sh
@@ -65,8 +65,8 @@ newgrp docker
 ### 3. Clone Repository
 
 ```bash
-git clone https://github.com/and3rn3t/dbt.git
-cd dbt
+git clone https://github.com/and3rn3t/data.git
+cd data
 ```
 
 ### 4. Configure Environment

@@ -76,8 +76,8 @@ docker ps
 
 ```bash
 # Clone your repository
-git clone https://github.com/and3rn3t/dbt.git
-cd dbt
+git clone https://github.com/and3rn3t/data.git
+cd data
 
 # Or if already cloned, pull latest
 git pull origin main

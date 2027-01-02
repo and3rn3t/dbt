@@ -9,8 +9,8 @@ echo ""
 echo "Step 1: Clone the repository"
 echo "----------------------------"
 cat << 'EOF'
-git clone https://github.com/and3rn3t/dbt.git
-cd dbt
+git clone https://github.com/and3rn3t/data.git
+cd data
 EOF
 
 echo ""

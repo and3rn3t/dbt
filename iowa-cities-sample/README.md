@@ -103,8 +103,8 @@ r-data/
 
 1. **Clone this repository**:
    ```bash
-   git clone https://github.com/and3rn3t/r-data.git
-   cd r-data
+   git clone https://github.com/and3rn3t/data.git
+   cd data/iowa-cities-sample
    ```
 
 2. **Open in RStudio** (recommended):

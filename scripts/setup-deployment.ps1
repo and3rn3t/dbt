@@ -228,7 +228,7 @@ $indexHtml = @"
 
         <div class="card">
             <h2>📂 Project Resources</h2>
-            <a href="https://github.com/and3rn3t/dbt" class="btn">GitHub Repository</a>
+            <a href="https://github.com/and3rn3t/data" class="btn">GitHub Repository</a>
             <a href="../README.md" class="btn">Documentation</a>
         </div>
     </div>

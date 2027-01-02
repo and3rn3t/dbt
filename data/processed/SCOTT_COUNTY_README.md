@@ -1,10 +1,12 @@
 # Scott County, Iowa - Cleaned Data Documentation
 
-> **Correction, January 2027: every education figure for Scott County here is wrong.**
+> **Correction, January 2027: the education figures for Scott County here were wrong, and are now corrected in place.**
 > The scripts asked the Census for the wrong codes, so associate's degrees were counted as
 > bachelor's degrees. That made Scott County look far better educated than it is, and put it first.
 > The other counties used the right codes. Conclusions that rest on that lead don't hold either.
-> This page is kept as it was written in October 2025. For the current figures, see
+> The right figure for 2021 is 33.6%: second of the four, behind Linn (34.3%) and ahead of
+> Dubuque (32.1%) and Black Hawk (29.5%). By 2024 Scott County is first, with 36.6%.
+> The rest of this page is as it was written in October 2025. For the current figures, see
 > [`data/processed/county_comparison`](county_comparison).
 
 **Last Updated:** October 7, 2025  
@@ -135,9 +137,9 @@ All cleaned datasets include:
 
 ### Education Achievement
 
-- Scott County: ~~43.5%~~ bachelor's degree or higher (2021)
+- Scott County: ~~43.5%~~ 33.6% bachelor's degree or higher (2021)
 - Iowa State: 29.7% bachelor's degree or higher
-- **Advantage:** +13.8 percentage points above state average
+- **Advantage:** +3.9 percentage points (corrected, was 13.8) above state average
 
 ### Housing Market
 

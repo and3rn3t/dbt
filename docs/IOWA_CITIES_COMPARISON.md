@@ -1,10 +1,12 @@
 # Iowa Major Cities Comparative Analysis Report
 
-> **Correction, January 2027: every education figure for Scott County here is wrong.**
+> **Correction, January 2027: the education figures for Scott County here were wrong, and are now corrected in place.**
 > The scripts asked the Census for the wrong codes, so associate's degrees were counted as
 > bachelor's degrees. That made Scott County look far better educated than it is, and put it first.
 > The other counties used the right codes. Conclusions that rest on that lead don't hold either.
-> This page is kept as it was written in October 2025. For the current figures, see
+> The right figure for 2021 is 33.6%: second of the four, behind Linn (34.3%) and ahead of
+> Dubuque (32.1%) and Black Hawk (29.5%). By 2024 Scott County is first, with 36.6%.
+> The rest of this page is as it was written in October 2025. For the current figures, see
 > [`data/processed/county_comparison`](../data/processed/county_comparison).
 
 **Analysis Date:** October 7, 2025  
@@ -66,19 +68,19 @@ This report presents a comprehensive comparative analysis of four major Iowa cou
 
 ### 📚 Education
 
-**Winner: Scott County (Davenport/Bettendorf)**
+**Winner: Linn County (Cedar Rapids)** (corrected in January 2027, was Scott County)
 
-**Rankings:**
+**Rankings, bachelor's degree or higher (2021), from `all_counties_timeseries.csv`:**
 
-1. Scott County - ~~43.5%~~ bachelor's degree or higher (2021)
-2. Linn County - 34.8%
-3. Dubuque County - 32.2%
-4. Black Hawk County - 29.7%
+1. Linn County - 34.3%
+2. Scott County - ~~43.5%~~ 33.6%
+3. Dubuque County - 32.1%
+4. Black Hawk County - 29.5%
 
 **Key Findings:**
 
-- Scott County maintains **consistent lead** in education attainment
-- Gap between #1 and #4 is **13.8 percentage points**
+- ~~Scott County maintains consistent lead in education attainment~~ Scott and Linn County are close in every year
+- Gap between #1 and #4 is **4.8 percentage points** (was 13.8)
 - All counties show upward trends in education levels
 - Education strongly correlates with income across all counties (r=0.41-0.50)
 
@@ -186,13 +188,13 @@ This report presents a comprehensive comparative analysis of four major Iowa cou
 
 - **Overall Rank:** Tied #1 (with Linn County)
 - **Average Rank Score:** 2.00
-- **Category Wins:** Education (1st), Housing Market (1st), Demographics (1st)
+- **Category Wins:** ~~Education (1st)~~ (2nd in 2021), Housing Market (1st), Demographics (1st)
 
 ### Top 3 Strengths
 
 1. **Education Leadership** 🎓
-   - Rank #1: Bachelor's degree or higher at ~~43.5%~~
-   - Nearly 10 percentage points above nearest competitor
+   - ~~Rank #1~~ Rank #2: Bachelor's degree or higher at ~~43.5%~~ 33.6%
+   - ~~Nearly 10 percentage points above nearest competitor~~ 0.7 points behind Linn County
    - Consistently high education levels across all 13 years
 
 2. **Housing Affordability** 🏠
@@ -226,7 +228,7 @@ This report presents a comprehensive comparative analysis of four major Iowa cou
 
 **Scott County excels in:**
 
-- Education attainment (clear leader)
+- Education attainment (~~clear leader~~ close second)
 - Housing market positioning
 - Demographic vitality (younger population)
 - Balanced growth across multiple sectors
@@ -329,12 +331,12 @@ This report presents a comprehensive comparative analysis of four major Iowa cou
 ### Scott County Strategic Recommendations
 
 1. **Leverage Education Advantage**
-   - Highest education attainment not translating to highest income
+   - ~~Highest~~ Second-highest education attainment, third-highest income
    - Opportunity: Attract higher-paying employers
    - Focus on knowledge economy sectors
 
 2. **Address Poverty-Education Paradox**
-   - 11.9% poverty despite ~~43.5%~~ bachelor's degrees
+   - 11.9% poverty despite ~~43.5%~~ 33.6% bachelor's degrees
    - Suggests income inequality within county
    - Need targeted support for lower-income residents
 
@@ -452,7 +454,7 @@ This report presents a comprehensive comparative analysis of four major Iowa cou
 
 ### 💡 Strategic Insights
 
-1. **Scott County's Position:** Tied for #1 overall, with clear education leadership
+1. **Scott County's Position:** Tied for #1 overall, ~~with clear education leadership~~ (worked out with the wrong education rank)
 2. **Linn County's Scale:** Largest population and strongest economic metrics
 3. **Dubuque's Momentum:** Highest growth rates signal emerging competitive threat
 4. **Black Hawk's Challenge:** Significant gaps in most metrics require focused intervention

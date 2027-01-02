@@ -1,10 +1,12 @@
 # Scott County Time Series Deep Analysis - Summary Report
 
-> **Correction, January 2027: every education figure for Scott County here is wrong.**
+> **Correction, January 2027: the education figures for Scott County here were wrong, and are now corrected in place.**
 > The scripts asked the Census for the wrong codes, so associate's degrees were counted as
 > bachelor's degrees. That made Scott County look far better educated than it is, and put it first.
 > The other counties used the right codes. Conclusions that rest on that lead don't hold either.
-> This page is kept as it was written in October 2025. For the current figures, see
+> The right figure for 2021 is 33.6%: second of the four, behind Linn (34.3%) and ahead of
+> Dubuque (32.1%) and Black Hawk (29.5%). By 2024 Scott County is first, with 36.6%.
+> The rest of this page is as it was written in October 2025. For the current figures, see
 > [`data/processed/county_comparison`](../data/processed/county_comparison).
 
 **Analysis Date:** October 7, 2025  
@@ -129,10 +131,10 @@ This comprehensive time series analysis reveals **strong, sustained economic gro
 
 ### Key Insight: Education-Income Connection
 
-**Bachelor's Degree ↔ Median Household Income** (r = 0.59)
+**Bachelor's Degree ↔ Median Household Income** (r = 0.83, corrected, was 0.59)
 
-- Moderate positive correlation
-- Education contributes to higher earnings
+- Positive correlation
+- Education may contribute to higher earnings
 - Supporting Scott County's competitive advantage in education
 
 ---
@@ -254,9 +256,9 @@ This comprehensive time series analysis reveals **strong, sustained economic gro
 
 ✅ **Above-State Education Levels**
 
-- ~~43.5%~~ bachelor's degree or higher (2021)
-- +13.8 pts above Iowa state average
-- Positive correlation with income (r = 0.59)
+- ~~43.5%~~ 33.6% bachelor's degree or higher (2021)
+- +3.9 pts (corrected, was 13.8) above Iowa state average
+- Positive correlation with income (r = 0.83, corrected, was 0.59)
 
 ### Areas to Monitor ⚠️
 
@@ -420,7 +422,7 @@ Scott County, Iowa demonstrates **exceptional economic performance** over the 13
 - ✅ Robust income growth (2.8% annually)
 - ✅ Exceptional housing market (nearly 1:1 with rent)
 - ✅ Low unemployment (4.1%)
-- ✅ High education levels (~~43.5%~~ bachelor's+)
+- ✅ High education levels (~~43.5%~~ 33.6% bachelor's+)
 - ✅ Steady population growth
 - ✅ Strong economic correlations
 

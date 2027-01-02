@@ -98,8 +98,8 @@ sudo usermod -aG docker $USER
 
 ```bash
 # Clone repository
-git clone https://github.com/and3rn3t/dbt.git
-cd dbt
+git clone https://github.com/and3rn3t/data.git
+cd data
 
 # Configure environment
 cp .env.example .env

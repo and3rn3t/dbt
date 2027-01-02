@@ -202,11 +202,8 @@ Check the `docs/` folder for detailed guides:
 
 ## 🧪 Testing
 
-All tests passed! ✅
-
-- 10 tests in test suite
-- 81% coverage on utility functions
-- Tests for data validation, path handling, and DataFrame operations
+- `tests/test_refresh_census.py` checks the Census figures: the codes, the calculations and the saved tables. The Census refresh job runs it each time, before it fetches anything
+- `tests/test_example.py` holds examples that check nothing in this repo
 
 ## 💡 Tips
 

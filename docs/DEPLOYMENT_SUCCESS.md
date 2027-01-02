@@ -162,8 +162,8 @@ sudo usermod -aG docker $USER
 newgrp docker
 
 # 2. Clone and configure
-git clone https://github.com/and3rn3t/dbt.git
-cd dbt
+git clone https://github.com/and3rn3t/data.git
+cd data
 cp .env.example .env
 nano .env  # Edit passwords!
 
