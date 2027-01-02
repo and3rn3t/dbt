@@ -67,3 +67,6 @@
 *.ipynb linguist-documentation
 *.sql linguist-detectable=true
 *.md linguist-detectable=false
+
+# Census tables: small, and worth reading line by line in a pull request
+data/processed/**/*.csv text eol=lf diff merge

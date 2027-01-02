@@ -1,5 +1,12 @@
 # Scott County Time Series Deep Analysis - Summary Report
 
+> **Correction, January 2027: every education figure for Scott County here is wrong.**
+> The scripts asked the Census for the wrong codes, so associate's degrees were counted as
+> bachelor's degrees. That made Scott County look far better educated than it is, and put it first.
+> The other counties used the right codes. Conclusions that rest on that lead don't hold either.
+> This page is kept as it was written in October 2025. For the current figures, see
+> [`data/processed/county_comparison`](../data/processed/county_comparison).
+
 **Analysis Date:** October 7, 2025  
 **Analysis Period:** 2009-2021 (13 years)  
 **Forecast Horizon:** 2022-2026 (5 years)  
@@ -247,7 +254,7 @@ This comprehensive time series analysis reveals **strong, sustained economic gro
 
 ✅ **Above-State Education Levels**
 
-- 43.5% bachelor's degree or higher (2021)
+- ~~43.5%~~ bachelor's degree or higher (2021)
 - +13.8 pts above Iowa state average
 - Positive correlation with income (r = 0.59)
 
@@ -413,7 +420,7 @@ Scott County, Iowa demonstrates **exceptional economic performance** over the 13
 - ✅ Robust income growth (2.8% annually)
 - ✅ Exceptional housing market (nearly 1:1 with rent)
 - ✅ Low unemployment (4.1%)
-- ✅ High education levels (43.5% bachelor's+)
+- ✅ High education levels (~~43.5%~~ bachelor's+)
 - ✅ Steady population growth
 - ✅ Strong economic correlations
 

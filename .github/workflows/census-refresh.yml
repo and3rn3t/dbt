@@ -1,0 +1,80 @@
+# Pulls the newest Census figures once a month. When a number changed, it opens
+# a pull request, so nothing reaches main until someone has looked at it.
+# The Census publishes one new year, usually in December or January.
+name: Census refresh
+
+on:
+  schedule:
+    - cron: '0 15 15 * *' # the 15th of each month, 9 AM Central in winter
+  workflow_dispatch:
+  # On a change to the job itself: check the Census codes, and fetch no figures.
+  pull_request:
+    paths:
+      - .github/workflows/census-refresh.yml
+      - scripts/refresh_census.py
+      - tests/test_refresh_census.py
+
+permissions:
+  contents: read
+
+concurrency:
+  group: census-refresh-${{ github.ref }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install the packages it needs
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet pandas requests pytest
+
+      - name: Test the calculations
+        run: '"$RUNNER_TEMP/venv/bin/python" -m pytest tests/test_refresh_census.py -q -o addopts='
+
+      - name: Check the Census codes
+        if: github.event_name == 'pull_request'
+        run: '"$RUNNER_TEMP/venv/bin/python" scripts/refresh_census.py --check'
+
+      - name: Get the figures
+        if: github.event_name != 'pull_request'
+        env:
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }} # free, from api.census.gov
+        run: '"$RUNNER_TEMP/venv/bin/python" scripts/refresh_census.py'
+
+      - name: Open a pull request if something changed
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          git add data/processed
+          if git diff --cached --quiet; then
+            echo "No new figures." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c census-refresh
+          git commit -m "feat: update the Census figures"
+          # This branch belongs to this job alone, so it starts fresh each time.
+          git push --force origin census-refresh
+          if [ -n "$(gh pr list --head census-refresh --state open --json number --jq '.[].number')" ]; then
+            echo "The open pull request now has the newest figures." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          body="Before: the tables in \`data/processed\` hold the figures from the last update.
+
+          After: they hold the newest figures from the American Community Survey, a yearly Census survey.
+
+          The Census refresh job made this. Look for jumps that seem too big before you merge."
+          if ! gh pr create --head census-refresh --title "feat: update the Census figures" --body "$body"; then
+            echo "New figures are on the branch census-refresh, but GitHub did not let this job open a pull request. Allow it under Settings > Actions > General, or open it here: $REPO_URL/compare/census-refresh" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi

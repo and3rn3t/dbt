@@ -44,14 +44,15 @@ CENSUS_DATASETS = {
         "name": "Educational Attainment",
         "variables": {
             "B15003_001E": "Total population 25 years and over",
-            "B15003_017E": "High school graduate (includes equivalency)",
-            "B15003_018E": "Some college, less than 1 year",
-            "B15003_019E": "Some college, 1 or more years, no degree",
-            "B15003_020E": "Associate's degree",
-            "B15003_021E": "Bachelor's degree",
-            "B15003_022E": "Master's degree",
-            "B15003_023E": "Professional school degree",
-            "B15003_024E": "Doctorate degree",
+            "B15003_017E": "Regular high school diploma",
+            "B15003_018E": "GED or alternative credential",
+            "B15003_019E": "Some college, less than 1 year",
+            "B15003_020E": "Some college, 1 or more years, no degree",
+            "B15003_021E": "Associate's degree",
+            "B15003_022E": "Bachelor's degree",
+            "B15003_023E": "Master's degree",
+            "B15003_024E": "Professional school degree",
+            "B15003_025E": "Doctorate degree",
         },
     },
     "income": {
@@ -396,9 +397,9 @@ def create_summary_report(all_data, year):
             bach_col = "Bachelor's degree or higher (%)"
             if bach_col in df.columns:
                 print(f"   College educated (bachelor's+): {df[bach_col].iloc[0]:.1f}%")
-            if "High school graduate (includes equivalency)" in df.columns:
+            if "Regular high school diploma" in df.columns:
                 print(
-                    f"   High school graduates: {df['High school graduate (includes equivalency)'].iloc[0]:,.0f}"
+                    f"   High school graduates: {df['Regular high school diploma'].iloc[0]:,.0f}"
                 )
 
         elif dataset_name == "income":
