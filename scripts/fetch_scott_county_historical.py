@@ -42,10 +42,10 @@ CENSUS_DATASETS = {
         "variables": {
             "B15003_001E": "Total population 25 years and over",
             "B15003_017E": "High school graduate",
-            "B15003_021E": "Bachelor's degree",
-            "B15003_022E": "Master's degree",
-            "B15003_023E": "Professional school degree",
-            "B15003_024E": "Doctorate degree",
+            "B15003_022E": "Bachelor's degree",
+            "B15003_023E": "Master's degree",
+            "B15003_024E": "Professional school degree",
+            "B15003_025E": "Doctorate degree",
         },
     },
     "income": {

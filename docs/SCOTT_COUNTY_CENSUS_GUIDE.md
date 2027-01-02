@@ -314,8 +314,10 @@ nyc_df = pd.read_csv('data/raw/nyc_sat_scores_*.csv')
 **Education:**
 
 - `B15003_001E`: Total population 25+ (denominator for education rates)
-- `B15003_021E`: Bachelor's degree holders
-- `B15003_022E`: Master's degree holders
+- `B15003_022E`: Bachelor's degree holders
+- `B15003_023E`: Master's degree holders
+- `B15003_024E`: Professional school degree holders
+- `B15003_025E`: Doctorate holders
 
 **Income:**
 

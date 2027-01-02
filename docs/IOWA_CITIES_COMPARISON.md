@@ -1,5 +1,12 @@
 # Iowa Major Cities Comparative Analysis Report
 
+> **Correction, January 2027: every education figure for Scott County here is wrong.**
+> The scripts asked the Census for the wrong codes, so associate's degrees were counted as
+> bachelor's degrees. That made Scott County look far better educated than it is, and put it first.
+> The other counties used the right codes. Conclusions that rest on that lead don't hold either.
+> This page is kept as it was written in October 2025. For the current figures, see
+> [`data/processed/county_comparison`](../data/processed/county_comparison).
+
 **Analysis Date:** October 7, 2025  
 **Data Source:** U.S. Census Bureau ACS 5-Year Estimates (2009-2021)  
 **Analysis Period:** 13 years of comprehensive data
@@ -63,7 +70,7 @@ This report presents a comprehensive comparative analysis of four major Iowa cou
 
 **Rankings:**
 
-1. Scott County - **43.5%** bachelor's degree or higher (2021)
+1. Scott County - ~~43.5%~~ bachelor's degree or higher (2021)
 2. Linn County - 34.8%
 3. Dubuque County - 32.2%
 4. Black Hawk County - 29.7%
@@ -184,7 +191,7 @@ This report presents a comprehensive comparative analysis of four major Iowa cou
 ### Top 3 Strengths
 
 1. **Education Leadership** 🎓
-   - Rank #1: Bachelor's degree or higher at 43.5%
+   - Rank #1: Bachelor's degree or higher at ~~43.5%~~
    - Nearly 10 percentage points above nearest competitor
    - Consistently high education levels across all 13 years
 
@@ -327,7 +334,7 @@ This report presents a comprehensive comparative analysis of four major Iowa cou
    - Focus on knowledge economy sectors
 
 2. **Address Poverty-Education Paradox**
-   - 11.9% poverty despite 43.5% bachelor's degrees
+   - 11.9% poverty despite ~~43.5%~~ bachelor's degrees
    - Suggests income inequality within county
    - Need targeted support for lower-income residents
 
@@ -458,8 +465,8 @@ This analysis produced the following outputs:
 
 ### Data Files (c:\git\dbt\data\processed\county_comparison\)
 
-1. **county_comparison_2021.csv** - Latest year snapshot comparison
-2. **county_rankings_2021.csv** - Rankings across all metrics
+1. **county_comparison_latest.csv** - Latest year snapshot comparison
+2. **county_rankings_latest.csv** - Rankings across all metrics
 3. **county_growth_rates.csv** - Annual and total growth calculations
 4. **all_counties_timeseries.csv** - Full 13-year dataset for all counties
 
