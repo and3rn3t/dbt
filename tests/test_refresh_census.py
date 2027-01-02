@@ -100,7 +100,7 @@ def test_fetch_year_reads_rows_by_county_and_drops_no_figure_codes(monkeypatch):
         return Reply([codes + ["state", "county"], *rows])
 
     monkeypatch.setattr(census.requests, "get", answer)
-    rows = census.fetch_year(2021)
+    rows = census.fetch_year(2021, "key")
     assert [r["county_fips"] for r in rows] == list(census.COUNTIES)
     assert [r["median_age"] for r in rows] == [163, 113, 13, 61]
     assert all(pd.isna(r["median_gross_rent"]) for r in rows)
@@ -117,7 +117,15 @@ def test_the_newest_year_skips_years_not_out_yet(monkeypatch):
 def test_a_web_page_instead_of_data_asks_for_a_key(monkeypatch):
     monkeypatch.setattr(census.requests, "get", lambda *a, **k: Reply())
     with pytest.raises(census.CensusError, match="CENSUS_API_KEY"):
-        census.fetch_year(2021)
+        census.fetch_year(2021, "key")
+
+
+def test_without_a_key_it_stops_before_asking_anything(monkeypatch):
+    monkeypatch.delenv("CENSUS_API_KEY", raising=False)
+    monkeypatch.setattr(census.sys, "argv", ["refresh_census.py"])
+    monkeypatch.setattr(census.requests, "get", lambda *a, **k: pytest.fail("asked"))
+    with pytest.raises(census.CensusError, match="free key"):
+        census.main()
 
 
 def test_the_key_never_shows_in_an_error(monkeypatch):

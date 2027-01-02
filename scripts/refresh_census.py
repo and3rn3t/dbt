@@ -6,6 +6,10 @@ once a month and opens a pull request when something changed.
 
     python scripts/refresh_census.py              # all years, up to the newest
     python scripts/refresh_census.py --last 2021  # stop at a year
+    python scripts/refresh_census.py --check      # only check the codes, no key needed
+
+It needs a free key from https://api.census.gov/data/key_signup.html in the
+environment variable CENSUS_API_KEY.
 
 The source is the American Community Survey (ACS), 5-year estimates. A figure
 "for 2021" is an average over 2017 to 2021.
@@ -107,7 +111,7 @@ def get_json(url, params=None, missing_ok=False):
             # Asked without a valid key, the service can answer with a web page.
             raise CensusError(
                 f"{url}: a web page came back instead of data. "
-                "The service probably wants a key: set CENSUS_API_KEY."
+                "The key in CENSUS_API_KEY is probably missing or not active yet."
             ) from None
     raise CensusError(f"{url}: no answer after 4 tries ({problem})")
 
@@ -139,16 +143,15 @@ def check_labels(year):
             raise CensusError(f"{code} is '{about.get('label')}', not {name}")
 
 
-def fetch_year(year, key=None):
+def fetch_year(year, key):
     """One row per county for one year."""
     codes = codes_for(year)
     params = {
         "get": ",".join(codes.values()),
         "for": "county:" + ",".join(COUNTIES),
         "in": "state:19",
+        "key": key,
     }
-    if key:
-        params["key"] = key
     header, *rows = get_json(API.format(year=year), params)
     found = {row[header.index("county")]: dict(zip(header, row)) for row in rows}
     if set(found) != set(COUNTIES):
@@ -290,10 +293,19 @@ def write(files, out=OUT):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--last", type=int, help="newest year to fetch")
+    parser.add_argument(
+        "--check", action="store_true", help="check the codes and fetch no figures"
+    )
     args = parser.parse_args()
+    key = os.getenv("CENSUS_API_KEY")
+    if not key and not args.check:
+        raise CensusError("CENSUS_API_KEY is not set. The Census needs a free key.")
     last = args.last or newest_year()
     check_labels(last)
-    key = os.getenv("CENSUS_API_KEY")
+    if args.check:
+        print(f"All {len(VARIABLES)} codes mean what we expect in {last}, the newest year.")
+        print("No figures were fetched.")
+        return
     records = []
     for year in range(FIRST_YEAR, last + 1):
         records += fetch_year(year, key)

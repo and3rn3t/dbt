@@ -7,7 +7,7 @@ on:
   schedule:
     - cron: '0 15 15 * *' # the 15th of each month, 9 AM Central in winter
   workflow_dispatch:
-  # On a change to the job itself: fetch everything as a trial, and keep nothing.
+  # On a change to the job itself: check the Census codes, and fetch no figures.
   pull_request:
     paths:
       - .github/workflows/census-refresh.yml
@@ -38,9 +38,14 @@ jobs:
       - name: Test the calculations
         run: '"$RUNNER_TEMP/venv/bin/python" -m pytest tests/test_refresh_census.py -q -o addopts='
 
+      - name: Check the Census codes
+        if: github.event_name == 'pull_request'
+        run: '"$RUNNER_TEMP/venv/bin/python" scripts/refresh_census.py --check'
+
       - name: Get the figures
+        if: github.event_name != 'pull_request'
         env:
-          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }} # optional
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }} # free, from api.census.gov
         run: '"$RUNNER_TEMP/venv/bin/python" scripts/refresh_census.py'
 
       - name: Open a pull request if something changed

@@ -17,7 +17,7 @@ Iowa in numbers: Census figures for four counties, kept up to date, plus the not
 The **Census refresh** job runs on the 15th of each month. It fetches every year again from the American Community Survey (ACS), a yearly Census survey, and opens a pull request if a number changed. Nothing reaches `main` until you merge that.
 
 - **Run it now:** on GitHub, open **Actions**, then **Census refresh**, then **Run workflow**. Or run `python scripts/refresh_census.py` on your computer.
-- **If it asks for a key:** get a [free Census key](https://api.census.gov/data/key_signup.html) and save it in the repo's settings as the secret `CENSUS_API_KEY`.
+- **It needs a key:** get a [free Census key](https://api.census.gov/data/key_signup.html) and save it in the repo's settings under **Secrets and variables**, **Actions**, as `CENSUS_API_KEY`. Without it, the job stops and says so.
 - **If it goes quiet:** GitHub switches off scheduled jobs in a public repo after 60 days without a commit. The Actions page then has a button to switch it back on.
 - **Education is blank for Scott County** until the first refresh is merged. The earlier figures counted the wrong degrees and were removed.
 
